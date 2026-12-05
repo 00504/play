@@ -20,8 +20,7 @@ https://mdstrm.com/live-stream-playlist/6444304a7c35450938089b24.m3u8
 https://viewhn.com/teleprogreso/live/chunks.m3u8
 https://viewhn.com/teleprogreso/live/playlist.m3u8
 #EXTINF:-1 tvg-id="vtv.com.hn" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/VTV_HN.png" group-title="Variedades",VTV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://ddycmnicl95kp.cloudfront.net/live/tzjntcuz6gj2/master.m3u8
+https://ddmxygudpzs6k.cloudfront.net/0_3/index.m3u8
 #EXTINF:-1 tvg-id="noticiero.sv" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Canal10_TVES.png" group-title="Variedades",Canal 10 TVES
 http://45.182.22.53:8000/play/a07k/index.m3u8
 https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8
@@ -205,12 +204,10 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=3032
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=3040
 https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="telehit.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Tele_Hit.png" group-title="Música",TELEHIT
-http://200.115.120.1:8000/play/ca048/index.m3u8
 http://138.59.177.78:9999/play/a009/index.m3u8
 http://179.60.224.196:8000/play/a0iz/index.m3u8
 http://179.60.224.196:8000/play/a0g1/index.m3u8
 #EXTINF:-1 tvg-id="telehit.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/TeleHit_Musica.png" group-title="Música",TELEHIT MUSICA
-http://200.115.120.1:8000/play/ca093/index.m3u8
 http://168.228.44.241:9997/play/a080/index.m3u8
 #EXTINF:-1 tvg-id="telemundo.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Telemundo.png" group-title="Noticias",Telemundo
 http://45.5.117.188:8000/play/a077/index.m3u8
@@ -346,7 +343,9 @@ http://187.102.208.83:8000/play/a05e/index.m3u8
 http://38.224.231.47:8000/play/a00g/index.m3u8
 http://209.14.108.65:8000/play/a01q/index.m3u8
 #EXTINF:-1 tvg-id="lovenature.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Love_Nature.png" group-title="Documentales",Love Nature
-https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/720p-cc/index.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37
+https://bantel-cdn1.iptvperu.tv:1936/ZyphraCast/love-nature/chunks.m3u8
+https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
 #EXTINF:-1 tvg-id="nationalgeographic.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Nat_Geo_HD.png" group-title="Documentales",National Geographic
 http://191.52.214.129:8000/play/a08o/index.m3u8
 http://185.244.235.120:9000/play/a09i/index.m3u8
@@ -358,10 +357,8 @@ http://181.224.255.210:8001/play/a0m2/index.m3u8
 http://45.171.64.30:8800/play/a057
 http://201.216.147.90:8729/play/a0p4
 #EXTINF:-1 tvg-id="nationalgeographic.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Nat_Geo_Wild.png" group-title="Documentales",NatGeo WILD
-http://45.134.141.161:2200/ARG/Nat_Geo_Wild_HD/index.m3u8
-http://88.212.15.29/live/test_ngw/playlist.m3u8
-http://176.65.153.78:8201/play/a085/index.m3u8
-http://193.33.39.108:9005/play/a02g
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://213.91.179.28:8000/play/a0cu
 #EXTINF:-1 tvg-id="nickelodeon.la" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Nickelodeon.png" group-title="Infantiles",nickelodeon
 http://191.52.214.129:8000/play/a09r/index.m3u8
 http://138.0.89.72:8000/play/a01u/index.m3u8
@@ -455,17 +452,18 @@ http://179.1.158.52:8000/play/a0eb/index.m3u8
 http://209.61.12.132:9000/play/a073/index.m3u8
 http://168.228.44.241:9998/play/a0at/index.m3u8
 #EXTINF:-1 tvg-id="televisa-networks.com/golden" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/G_Premier.png" group-title="Peliculas",GOLDEN PREMIER
-http://168.228.44.241:9997/play/a06n/index.m3u8
-http://168.228.44.241:9997/play/a06m/index.m3u8
+http://38.190.100.202:8000/play/a046/index.m3u8
 http://38.225.117.1:9005/play/a01x/index.m3u8
+http://168.228.44.241:9997/play/a06m/index.m3u8
 http://179.1.202.34:45000/play/a0m5/index.m3u8
 http://201.216.147.90:8729/play/a0hb
 #EXTINF:-1 tvg-id="hbo.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/HBO.png" group-title="Peliculas",HBO
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/32.m3u8
+http://15.204.246.24:8080/HBOHD/index.m3u8
 http://200.7.99.59:8000/play/a0jt/index.m3u8
 http://191.52.214.129:8000/play/a09k/index.m3u8
 http://168.228.44.241:9997/play/a00b/index.m3u8
 http://186.33.40.97:8789/play/68
-http://15.204.246.24:8080/HBOHD/index.m3u8
 #EXTINF:-1 tvg-id="hbo.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/HBO_2.png" group-title="Peliculas",HBO2
 http://186.33.0.101:4430/play/ch47/index.m3u8
 #EXTINF:-1 tvg-id="hbo.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/HBO_Family.png" group-title="Peliculas",HBO family
@@ -535,13 +533,14 @@ http://190.61.101.11:7050/play/a06k/index.m3u8
 http://190.60.59.60:8000/play/a0sk/index.m3u8
 http://186.148.196.250:81/play/a0ij/index.m3u8
 #EXTINF:-1 tvg-id="universalplus.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Universal_TV.png" group-title="Series",UNIVERSAL Channel
-http://181.78.0.107:8006/play/a06y/index.m3u8
+http://38.190.100.202:8000/play/a00t/index.m3u8
 http://181.224.255.210:8001/play/a0lp/index.m3u8
 http://15.204.246.24:8080/UniversalHD/index.m3u8
 #EXTINF:-1 tvg-id="universalplus.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Universal_Cinema.png" group-title="Peliculas",UNIVERSAL Cinema
 http://38.190.100.202:8000/play/a04z/index.m3u8
 http://186.33.0.57:8000/play/a05x/index.m3u8
 http://154.12.110.211:9000/play/a0bc/index.m3u8
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/61.m3u8
 #EXTINF:-1 tvg-id="universalplus.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Universal_Premiere.png" group-title="Peliculas",UNIVERSAL Premiere
 http://38.190.100.202:8000/play/a04p/index.m3u8
 http://186.33.0.57:8000/play/a04h/index.m3u8
