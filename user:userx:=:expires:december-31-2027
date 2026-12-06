@@ -177,6 +177,7 @@ http://181.119.66.28:8081/HISTORY-2/index.m3u8
 http://45.167.2.101:8000/play/a0qf/index.m3u8
 #EXTINF:-1 tvg-id="venus.com.py" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/VENUS_Media.png" group-title="Música",VENUS Media
 https://copacogen.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/66.m3u8
 #EXTINF:-1 tvg-id="intravel.fi" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/In_Travel.png" group-title="Entretenimiento",INTRAVEL
 https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/1080p/index.m3u8
 #EXTINF:-1 tvg-id="milenio.com" tvg-logo="https://i.imgur.com/TG1T5Oh.png" group-title="Noticias",Milenio Television
@@ -289,8 +290,8 @@ http://45.190.13.8/TUDNHD/index.m3u8
 #EXTINF:-1 tvg-id="tvaztecaguate.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Azteca_Guate.png" group-title="Variedades",azteca GUATE
 http://200.115.96.61:9090/play/a0jb/index.m3u8
 #EXTINF:-1 tvg-id="bandamax.tv" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Bandamax.png" group-title="Música",BANDAMAX
-http://38.211.118.57:50002/play/a0b5/index.m3u8
 http://168.228.44.241:9997/play/a072/index.m3u8
+http://38.211.118.57:50002/play/a0b5/index.m3u8
 #EXTINF:-1 tvg-id="caracoltv.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Caracol_CO.png" group-title="Variedades",Caracol TV
 http://179.1.199.50:9000/play/a0a1/index.m3u8
 http://190.60.48.156:9010/play/a004/index.m3u8
@@ -529,17 +530,18 @@ http://45.190.13.8/SonyMoviesHD/index.m3u8
 #EXTINF:-1 tvg-id="latamwbd.com/space" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Space_Channel.png" group-title="Peliculas",SPACE X
 http://38.190.100.202:8000/play/a0bj/index.m3u8
 http://181.78.12.119:16123/play/a0be/index.m3u8
+http://201.174.175.3:8000/play/a0vd/index.m3u8
 http://24.152.54.30:8085/play/a04h
 #EXTINF:-1 tvg-id="starplus.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Star_Channel.png" group-title="Peliculas",STAR Channel
 http://191.52.214.129:8000/play/a09b/index.m3u8
 http://181.78.12.119:16123/play/ch07/index.m3u8
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
 http://38.190.100.202:8000/play/a02a/index.m3u8
 http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
 http://179.1.199.50:9000/play/a07t/index.m3u8
 http://179.1.110.145:9000/play/a07t/index.m3u8
 http://72.1.184.5:8089/play/a06e/index.m3u8
 http://15.204.246.24:8080/StudioUniversalHD/index.m3u8
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
 #EXTINF:-1 tvg-id="studiouniversal.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Studio_Universal.png" group-title="Peliculas",STUDIO Universal 
 http://191.52.214.129:8000/play/a0a5/index.m3u8
 http://190.121.140.222:8081/STUDIO-UNIVERSAL/index.m3u8
@@ -552,6 +554,7 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/53.m3u8
 http://190.60.59.60:8000/play/a0uh/index.m3u8
 http://190.61.101.11:7050/play/a06k/index.m3u8
 #EXTINF:-1 tvg-id="tntdrama.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/TNT_Series.png" group-title="Series",TNT Series
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/57.m3u8
 http://190.60.59.60:8000/play/a0sk/index.m3u8
 http://186.148.196.250:81/play/a0ij/index.m3u8
 #EXTINF:-1 tvg-id="universalplus.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Universal_TV.png" group-title="Series",UNIVERSAL Channel
