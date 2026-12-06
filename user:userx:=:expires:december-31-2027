@@ -77,6 +77,7 @@ http://38.137.192.250:8000/play/cvmseries
 http://38.137.192.250:8000/play/fe2s
 http://185.47.212.25/svt24/index.m3u8
 http://177.234.218.66:8084/play/a01x/index.m3u8
+https://183.giatvcdn.com/ssh101/ssh101/dbslat/chunks.m3u8
 #EXTINF:-1 tvg-id="hbomax.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Cartoon_Network.png" group-title="Infantiles",Cartoon Network
 http://179.1.210.206:8097/play/a07d/index.m3u8
 http://179.60.224.196:8000/play/a0hn/index.m3u8
@@ -173,8 +174,8 @@ http://186.33.27.9:8000/play/a02k/index.m3u8
 http://186.33.0.57:8000/play/a01p/index.m3u8
 http://181.119.66.28:8081/HISTORY-2/index.m3u8
 http://45.167.2.101:8000/play/a0qf/index.m3u8
-#EXTINF:-1 tvg-id="hispantv.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Hispan_TV.png" group-title="Noticias",HiSPAN TV
-https://live.presstv.ir/hls/hispantv_5_482/index.m3u8
+#EXTINF:-1 tvg-id="venus.com.py" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/VENUS_Media.png" group-title="Música",VENUS Media
+https://copacogen.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8
 #EXTINF:-1 tvg-id="intravel.fi" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/In_Travel.png" group-title="Entretenimiento",INTRAVEL
 https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/1080p/index.m3u8
 #EXTINF:-1 tvg-id="milenio.com" tvg-logo="https://i.imgur.com/TG1T5Oh.png" group-title="Noticias",Milenio Television
@@ -218,6 +219,7 @@ http://179.60.224.196:8000/play/a0g1/index.m3u8
 http://177.234.218.66:8084/play/a071/index.m3u8
 http://168.228.44.241:9997/play/a080/index.m3u8
 #EXTINF:-1 tvg-id="telemundo.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Telemundo.png" group-title="Noticias",Telemundo
+http://190.120.26.242:8000/play/a07z/index.m3u8
 http://45.5.117.188:8000/play/a077/index.m3u8
 http://138.59.177.78:9999/play/a0ha/index.m3u8
 http://168.228.44.241:9997/play/a07g/index.m3u8
@@ -398,6 +400,7 @@ http://154.58.202.18:8080/mbc2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="telebolivar.com.co" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Tele_Bol%C3%ADbar.png" group-title="Variedades",TeleBolívar
 https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8
 #EXTINF:-1 tvg-id="mitelefe.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Telefe_AR.png" group-title="Variedades",telefe
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/81.m3u8
 http://45.188.229.33:8000/play/a1dm/index.m3u8
 http://200.115.120.1:8000/play/ca016/index.m3u8
 #EXTINF:-1 tvg-id="televisa-networks.com/tlnovelas" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/TLN_tlnovelas.png" group-title="Telenovelas",tlnovelas
@@ -520,7 +523,8 @@ http://24.152.54.30:8085/play/a005/index.m3u8
 http://200.229.147.210:9999/play/a0an/index.m3u8
 http://45.190.13.8/SonyMoviesHD/index.m3u8
 #EXTINF:-1 tvg-id="latamwbd.com/space" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Space_Channel.png" group-title="Peliculas",SPACE X
-http://191.52.214.129:8000/play/a09a/index.m3u8
+http://38.190.100.202:8000/play/a0bj/index.m3u8
+http://24.152.54.30:8085/play/a04h
 #EXTINF:-1 tvg-id="starplus.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Star_Channel.png" group-title="Peliculas",STAR Channel
 http://191.52.214.129:8000/play/a09b/index.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
@@ -535,7 +539,7 @@ http://191.52.214.129:8000/play/a0a5/index.m3u8
 http://190.121.140.222:8081/STUDIO-UNIVERSAL/index.m3u8
 http://38.225.117.1:9005/play/a00s/index.m3u8
 http://168.228.44.241:9998/play/a0am/index.m3u8
-http://24.152.54.30:8085/play/a0qs/index.m3u8 
+http://24.152.54.30:8085/play/a0qs
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/53.m3u8
 #EXTINF:-1 tvg-id="tntdrama.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/TNT.png" group-title="Peliculas",TNT 
 http://190.60.59.60:8000/play/a0uh/index.m3u8
@@ -565,4 +569,3 @@ http://177.234.218.66:8084/play/a084/index.m3u8
 #EXTINF:-1 tvg-id="warnerbroslatino.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Warner_TV.png" group-title="Peliculas",Warner Bros
 http://177.234.218.66:8084/play/a09t/index.m3u8
 http://138.59.177.78:9999/play/a0lt/index.m3u8
-http://205.235.6.29:8000/play/a0ys/index.m3u8
