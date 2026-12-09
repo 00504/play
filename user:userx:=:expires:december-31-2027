@@ -220,6 +220,8 @@ http://179.60.224.196:8000/play/a0g1/index.m3u8
 http://177.234.218.66:8084/play/a071/index.m3u8
 http://168.228.44.241:9997/play/a080/index.m3u8
 #EXTINF:-1 tvg-id="telemundo.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Telemundo.png" group-title="Noticias",Telemundo
+http://5.mdtv.me:80/play/2106o5rcxyCrE0eFDPgu3o2bVP6_blHOO1vaFrxTDVj3RQbfof0TbqblYmJ_hBA2fxz8IA9XsdHCRAkm-EkniqhX6h6QACNAx3ADL5NXJkhWIZ2_1qhzUq_1J2Y_j-iictZca9NFuyHzM4m8H0BUxYWQgCmaJfw3wk3XiXbW3WQ?ext=.ts
+http://5.mdtv.me:80/play/2106o5rcxyCrE0eFDPgu3o2bVP6_blHOO1vaFrxTDVj3RQbfof0TbqblYmJ_hBA2fxz8IA9XsdHCRAkm-EkniqhX6h6QACNAx3ADL5NXJkhyBbXzO6ex51fQrIxgE4yu7MndVdExfZBo_unscV3E3tQHLVCM4T6KiJe66PE9mfo?ext=.ts
 http://190.120.26.242:8000/play/a07z/index.m3u8
 http://45.5.117.188:8000/play/a077/index.m3u8
 http://138.59.177.78:9999/play/a0ha/index.m3u8
