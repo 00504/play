@@ -63,7 +63,6 @@ https://stream.mux.com/QpB02005plpHBD02v00YTX7R89p1NT00tijln00SY6DAmgpoU.m3u8
 https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr_720.m3u8
 https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8
 #EXTINF:-1 tvg-id="adultswim.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Adult_Swim.png" group-title="Infantiles",Adult Swim
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/08.m3u8
 http://177.234.218.66:8084/play/a09g/index.m3u8
 http://179.1.210.206:8097/play/a09c/index.m3u8
 http://179.1.202.34:45000/play/a0lq/index.m3u8
@@ -303,11 +302,11 @@ http://45.190.13.8/TUDNHD/index.m3u8
 #EXTINF:-1 tvg-id="tvaztecaguate.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Azteca_Guate.png" group-title="Variedades",azteca GUATE
 http://200.115.96.61:9090/play/a0jb/index.m3u8
 #EXTINF:-1 tvg-id="bandamax.tv" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Bandamax.png" group-title="Música",BANDAMAX
-http://181.78.106.127:5000/play/ca064/index.m3u8
 http://190.61.101.11:7050/play/a04n/index.m3u8
 http://190.120.26.242:8000/play/a07s/index.m3u8
 http://38.211.118.57:50002/play/a0b5/index.m3u8
 http://168.228.44.241:9997/play/a072/index.m3u8
+http://181.78.106.127:5000/play/ca064/index.m3u8
 #EXTINF:-1 tvg-id="caracoltv.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Caracol_CO.png" group-title="Variedades",Caracol TV
 http://179.1.199.50:9000/play/a0a1/index.m3u8
 http://190.60.48.156:9010/play/a004/index.m3u8
@@ -490,7 +489,6 @@ http://168.228.44.241:9997/play/a06m/index.m3u8
 http://179.1.202.34:45000/play/a0m5/index.m3u8
 http://201.216.147.90:8729/play/a0hb
 #EXTINF:-1 tvg-id="hbo.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/HBO.png" group-title="Peliculas",HBO
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/32.m3u8
 http://15.204.246.24:8080/HBOHD/index.m3u8
 http://200.7.99.59:8000/play/a0jt/index.m3u8
 http://201.174.175.3:8000/play/a0y0/index.m3u8
@@ -524,7 +522,8 @@ http://181.78.0.107:8006/play/a089/index.m3u8
 #EXTINF:-1 tvg-id="mytimemovienetwork.com" tvg-logo="https://i.imgur.com/pw4NZK1.png" group-title="Peliculas",MyTime Movie
 https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="cinesony.us" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Sony_Channel.png" group-title="Peliculas",SONY CHANNEL
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/49.m3u8
+http://187.102.210.46/SONY_HD/index.m3u8
+http://138.121.15.230:9002/SONY/index.m3u8
 http://181.78.12.119:16123/play/a0d8/index.m3u8
 http://190.121.140.222:8081/SONY/index.m3u8
 http://186.33.27.9:8000/play/a00b/index.m3u8
@@ -532,7 +531,6 @@ http://186.33.27.9:8000/play/a00b/index.m3u8
 http://209.61.12.132:9000/play/a09n/index.m3u8
 http://132.255.210.69:8000/play/a03i/index.m3u8
 http://72.1.184.5:8089/play/a0ao/index.m3u8
-http://187.102.210.46/SONY_HD/index.m3u8
 http://15.204.246.24:8080/SonyHD/index.m3u8
 #EXTINF:-1 tvg-id="cinesony.us" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Sony_Cine.png" group-title="Peliculas",SONY cine
 https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
@@ -581,7 +579,6 @@ http://15.204.246.24:8080/UniversalHD/index.m3u8
 http://38.190.100.202:8000/play/a04z/index.m3u8
 http://186.33.0.57:8000/play/a05x/index.m3u8
 http://154.12.110.211:9000/play/a0bc/index.m3u8
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/61.m3u8
 #EXTINF:-1 tvg-id="universalplus.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Universal_Premiere.png" group-title="Peliculas",UNIVERSAL Premiere
 http://38.190.100.202:8000/play/a04p/index.m3u8
 http://186.33.0.57:8000/play/a04h/index.m3u8
