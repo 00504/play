@@ -386,6 +386,7 @@ http://45.171.64.30:8800/play/a057
 http://201.216.147.90:8729/play/a0p4
 #EXTINF:-1 tvg-id="nationalgeographic.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Nat_Geo_Wild.png" group-title="Documentales",NatGeo WILD
 http://111.88.7.92:8000/play/a04w/index.m3u8
+http://213.91.179.28:8000/play/a0cu
 #EXTINF:-1 tvg-id="nickelodeon.la" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Nickelodeon.png" group-title="Infantiles",nickelodeon
 http://191.52.214.129:8000/play/a09r/index.m3u8
 http://138.0.89.72:8000/play/a01u/index.m3u8
@@ -433,6 +434,11 @@ https://stream.mux.com/QpB02005plpHBD02v00YTX7R89p1NT00tijln00SY6DAmgpoU.m3u8
 #EXTINF:-1 tvg-id="ThisisBulgariaHD.bg@SD" tvg-logo="https://i.imgur.com/062jkXw.png" group-title="Entretenimiento",This is Bulgaria
 https://streamer103.neterra.tv/thisisbulgaria/thisisbulgaria_SD.m3u8
 https://streamer103.neterra.tv/thisisbulgaria/thisisbulgaria_HD.m3u8
+#EXTINF:-1 tvg-id="cultura.uol.com.br" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/TV_Cultura.png" group-title="Noticias",tv Cultura BR
+http://170.83.16.50/CULTURA/index.m3u8
+http://186.219.52.187/cultura/index.m3u8
+https://jmp2.uk/plu-62e010e6cd663f0007e57dc8.m3u8
+https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 #EXTINF:-1 tvg-id="rtve.es" tvg-logo="https://i.imgur.com/iODADvi.png" group-title="Noticias",tve Internacional
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
 #EXTINF:-1 tvg-id="venus.com.py" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/VENUS_Media.png" group-title="Música",VENUS Media
