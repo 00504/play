@@ -443,11 +443,6 @@ https://stream.mux.com/QpB02005plpHBD02v00YTX7R89p1NT00tijln00SY6DAmgpoU.m3u8
 #EXTINF:-1 tvg-id="ThisisBulgariaHD.bg@SD" tvg-logo="https://i.imgur.com/062jkXw.png" group-title="Entretenimiento",This is Bulgaria
 https://streamer103.neterra.tv/thisisbulgaria/thisisbulgaria_SD.m3u8
 https://streamer103.neterra.tv/thisisbulgaria/thisisbulgaria_HD.m3u8
-#EXTINF:-1 tvg-id="cultura.uol.com.br" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/TV_Cultura.png" group-title="Noticias",tv Cultura BR
-http://170.83.16.50/CULTURA/index.m3u8
-http://186.219.52.187/arte_1/index.m3u8
-https://jmp2.uk/plu-62e010e6cd663f0007e57dc8.m3u8
-https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 #EXTINF:-1 tvg-id="rtve.es" tvg-logo="https://i.imgur.com/iODADvi.png" group-title="Noticias",tve Internacional
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
 #EXTINF:-1 tvg-id="venus.com.py" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/VENUS_Media.png" group-title="Música",VENUS Media
