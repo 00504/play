@@ -178,10 +178,10 @@ http://186.33.0.57:8000/play/a01p/index.m3u8
 http://45.167.2.101:8000/play/a0qf/index.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8
 #EXTINF:-1 tvg-id="history.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/History_2.png" group-title="Documentales",History 2
-http://177.234.218.66:8084/play/a07z/index.m3u8
 http://138.121.15.230:9001/HISTORY-2/index.m3u8
 http://138.121.15.230:9002/HISTORY-2/index.m3u8
 http://138.121.15.230:9003/HISTORY-2/index.m3u8
+http://177.234.218.66:8084/play/a07z/index.m3u8
 #EXTINF:-1 tvg-id="intravel.fi" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/In_Travel.png" group-title="Entretenimiento",INTRAVEL
 https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/1080p/index.m3u8
 #EXTINF:-1 tvg-id="milenio.com" tvg-logo="https://i.imgur.com/TG1T5Oh.png" group-title="Noticias",Milenio Television
