@@ -70,12 +70,8 @@ http://45.188.229.33:8000/play/a1dp/index.m3u8
 http://181.78.211.244:8000/play/a0ck/index.m3u8
 http://181.78.211.244:8005/play/a0ck/index.m3u8
 #EXTINF:-1 tvg-id="animeonegai.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Anime_Onegai.png" group-title="Infantiles",Anime Onegai
-http://38.137.192.250:8000/play/okok
-http://38.137.192.250:8000/play/cvmseries
-http://38.137.192.250:8000/play/fe2s
-http://185.47.212.25/svt24/index.m3u8
-http://177.234.218.66:8084/play/a01x/index.m3u8
 https://183.giatvcdn.com/ssh101/ssh101/dbslat/chunks.m3u8
+http://177.234.218.66:8084/play/a01x/index.m3u8
 #EXTINF:-1 tvg-id="hbomax.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Cartoon_Network.png" group-title="Infantiles",Cartoon Network
 http://179.1.210.206:8097/play/a07d/index.m3u8
 http://179.60.224.196:8000/play/a0hn/index.m3u8
@@ -185,6 +181,7 @@ http://45.167.2.101:8000/play/a0qf/index.m3u8
 http://15.204.246.24:8080/HOLATVHD/index.m3u8
 http://190.120.26.242:8000/play/a0hx/index.m3u8
 http://201.174.175.3:8000/play/a0u5/index.m3u8
+http://177.234.218.66:8084/play/a07z/index.m3u8
 #EXTINF:-1 tvg-id="intravel.fi" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/In_Travel.png" group-title="Entretenimiento",INTRAVEL
 https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/1080p/index.m3u8
 #EXTINF:-1 tvg-id="milenio.com" tvg-logo="https://i.imgur.com/TG1T5Oh.png" group-title="Noticias",Milenio Television
@@ -234,6 +231,7 @@ http://201.216.147.90:8729/play/a00z
 #EXTINF:-1 tvg-id="telemundo.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Telemundo.png" group-title="Noticias",Telemundo
 http://190.120.26.242:8000/play/a07z/index.m3u8
 http://45.5.117.188:8000/play/a077/index.m3u8
+http://177.234.218.66:8084/play/a080/index.m3u8
 http://138.59.177.78:9999/play/a0ha/index.m3u8
 http://168.228.44.241:9997/play/a07g/index.m3u8
 http://190.123.76.22:8002/play/a03v/index.m3u8
@@ -304,6 +302,7 @@ http://45.190.13.8/TUDNHD/index.m3u8
 #EXTINF:-1 tvg-id="tvaztecaguate.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Azteca_Guate.png" group-title="Variedades",azteca GUATE
 http://200.115.96.61:9090/play/a0jb/index.m3u8
 #EXTINF:-1 tvg-id="bandamax.tv" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Bandamax.png" group-title="Música",BANDAMAX
+http://177.234.218.66:8084/play/a07y/index.m3u8
 http://190.61.101.11:7050/play/a04n/index.m3u8
 http://190.120.26.242:8000/play/a07s/index.m3u8
 http://38.211.118.57:50002/play/a0b5/index.m3u8
@@ -370,9 +369,11 @@ http://187.102.208.83:8000/play/a05e/index.m3u8
 http://38.224.231.47:8000/play/a00g/index.m3u8
 http://209.14.108.65:8000/play/a01q/index.m3u8
 #EXTINF:-1 tvg-id="lovenature.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Love_Nature.png" group-title="Documentales",Love Nature
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37
-https://bantel-cdn1.iptvperu.tv:1936/ZyphraCast/love-nature/chunks.m3u8
+http://88.212.15.50/live/test_lovenature/playlist.m3u8
 https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
+https://bantel-cdn1.iptvperu.tv:1936/ZyphraCast/love-nature/chunks.m3u8
+https://bantel-cdn1.iptvperu.tv:1936/ZyphraCast/love-nature/playlist.m3u8
+https://jmp2.uk/stvp-USBA3400003IP
 #EXTINF:-1 tvg-id="nationalgeographic.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Nat_Geo_HD.png" group-title="Documentales",National Geographic
 http://191.52.214.129:8000/play/a08o/index.m3u8
 http://185.244.235.120:9000/play/a09i/index.m3u8
@@ -410,8 +411,10 @@ https://streamcdnc2-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uh
 #EXTINF:-1 tvg-id="multicablemas.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Sula_tv.png" group-title="Variedades",SULA tv
 https://vs20.live.opencaster.com/multicabletv1_18dcd0b9/index.m3u8
 #EXTINF:-1 tvg-id="supercablecr.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Super_Cable.png" group-title="Variedades",SUPER Cable
+http://38.137.192.250:8000/play/okok
+http://38.137.192.250:8000/play/cvmseries
+http://38.137.192.250:8000/play/fe2s
 http://191.102.39.254:5000/live/5up3r5/playlist.m3u8
-http://154.58.202.18:8080/mbc2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="telebolivar.com.co" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Tele_Bol%C3%ADbar.png" group-title="Variedades",TeleBolívar
 https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8
 #EXTINF:-1 tvg-id="mitelefe.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Telefe_AR.png" group-title="Variedades",telefe
