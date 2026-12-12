@@ -1,5 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="tcsgo.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/SV_Plus.png" group-title="Variedades",SV+ Plus
+https://dash2.antik.sk/live/test_rybalka_tv_atktv/playlist.m3u8
 https://stream.mux.com/QpB02005plpHBD02v00YTX7R89p1NT00tijln00SY6DAmgpoU.m3u8
 #EXTINF:-1 tvg-id="tcsgo.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Canal2_SV.png" group-title="Variedades",Canal 2 SV
 http://186.33.24.156:8000/play/a0kn/index.m3u8
@@ -358,6 +359,9 @@ https://59ec5453559f0.streamlock.net/energytvfashion/smil:WEB/playlist.m3u8
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=67c0c39764ad6f7dab07aa0b
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01546-ftv-fashiontv-xiaomi/playlist.m3u8
 https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
+#EXTINF:-1 tvg-id="fishingandhuntingtv.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/Fishing_Hunting.png" group-title="Variedades",Fishing & Hunting
+http://88.212.7.14/live/test_fishing_hunting/playlist.m3u8
+http://88.212.7.14/live/fishing_hun/index.m3u8
 #EXTINF:-1 tvg-id="guatevision.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/GUATE_vision.png" group-title="Variedades",GUATEvisión
 https://mdstrm.com/live-stream-playlist/69f8df22a762c9b1ab3eabca.m3u8
 #EXTINF:-1 tvg-id="hola.com/tv" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/%C2%A1HOLA!_Play.png" group-title="Entretenimiento",¡HOLA! Play
